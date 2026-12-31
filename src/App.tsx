@@ -6,17 +6,17 @@ import MainPage from "./pages/MainPage";
 import NotFoundPage from "./pages/NotFoundPage";
 
 function App() {
- return (
-  <>
-   <Header />
-   <Routes>
-    <Route path="/" element={<MainPage />} />
-    <Route path="/detail/:id" element={<DetailPage />} />
-    <Route path="*" element={<NotFoundPage />} />
-   </Routes>
-   <Footer />
-  </>
- );
+  return (
+    <>
+      <Header />
+      <Routes>
+        <Route path="/" element={<MainPage />} />
+        <Route path="/detail/:id" element={<DetailPage />} />
+        <Route path="*" element={<NotFoundPage />} />
+      </Routes>
+      <Footer />
+    </>
+  );
 }
 
 export default App;
